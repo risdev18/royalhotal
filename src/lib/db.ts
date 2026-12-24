@@ -10,6 +10,9 @@ export function getDbPath(): string {
   if (process.env.ROYAL_DB_PATH) {
     return process.env.ROYAL_DB_PATH;
   }
+  if (process.env.VERCEL) {
+    return "/tmp/royal_restaurant.db";
+  }
   const dataDir = path.join(process.cwd(), "data");
   if (!fs.existsSync(dataDir)) {
     fs.mkdirSync(dataDir, { recursive: true });
