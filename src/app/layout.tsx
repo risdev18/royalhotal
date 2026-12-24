@@ -16,8 +16,7 @@ const dmSans = DM_Sans({
   weight: ["400", "500", "600", "700"],
 });
 
-const OG_IMAGE_URL =
-  "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&h=630&q=85";
+const OG_IMAGE_URL = "https://royalhotal.vercel.app/og-image.jpg";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://royalhotal.vercel.app"),
@@ -34,6 +33,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: OG_IMAGE_URL,
+        secureUrl: OG_IMAGE_URL,
+        type: "image/jpeg",
         width: 1200,
         height: 630,
         alt: "The Royal Family Restaurant | Royal Family Lounge & Bar",
