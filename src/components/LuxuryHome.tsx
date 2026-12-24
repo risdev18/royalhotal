@@ -245,10 +245,10 @@ export function LuxuryHome({
 
           <div className="hidden lg:flex items-center gap-5">
             <a
-              href="tel:+918329921125"
+              href="tel:+919876543210"
               className="text-xs tracking-wider text-[#D9CCBA] hover:text-[#C5A46D] transition"
             >
-              083299 21125
+              +91 98765 43210
             </a>
             {firstTableToken && (
               <Link
@@ -732,7 +732,7 @@ export function LuxuryHome({
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="h-4 w-4 text-[#C5A46D] shrink-0" />
-                <a href="tel:+918329921125" className="hover:text-[#C5A46D]">
+                <a href="tel:+919876543210" className="hover:text-[#C5A46D]">
                   {restaurant.phone}
                 </a>
               </div>

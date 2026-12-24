@@ -184,7 +184,7 @@ export function RoyalBillModal({
             {restaurantName}
           </h2>
           <p className="mt-1 text-[11px] text-[#5c432c]">
-            Paanchbatti, Mahim Rd, Above Dominos, Palghar West · +91 83299 21125
+            Paanchbatti, Mahim Rd, Above Dominos, Palghar West · +91 98765 43210
           </p>
 
           <div className="mt-4 flex flex-wrap items-center justify-center gap-4 text-xs font-medium text-[#5c432c]">
