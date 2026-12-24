@@ -51,7 +51,7 @@ export function PalaceGateHero({
         {/* Interior Hero Content (Fades in after entering gates) */}
         <motion.div
           style={{ opacity: interiorContentOpacity, y: interiorContentY }}
-          className="relative z-20 mx-auto flex h-full max-w-7xl flex-col justify-end px-6 pb-20"
+          className="relative z-20 mx-auto flex h-full max-w-7xl flex-col justify-end px-5 pb-24 sm:px-6 sm:pb-20"
         >
           <div className="inline-flex w-fit items-center gap-2 border border-[#C5A46D]/45 bg-[#171615]/75 px-4 py-1.5 backdrop-blur-sm">
             <Star className="h-3.5 w-3.5 fill-[#C5A46D] text-[#C5A46D]" />

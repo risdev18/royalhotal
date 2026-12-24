@@ -211,9 +211,10 @@ export function LuxuryHome({
       />
       <DemoBar tables={tables} currentRoute="home" />
 
-      {/* Top Editorial Navigation (Pure Luxury Header) */}
+      {/* Top Editorial Navigation (Pure Luxury Header — centered on mobile) */}
       <header className="sticky top-0 z-40 border-b border-[#C5A46D]/15 bg-[#171615]/85 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+        <div className="mx-auto grid max-w-7xl grid-cols-[40px_1fr_40px] items-center px-4 py-3.5 lg:flex lg:justify-between lg:px-6 lg:py-4">
+          <div className="lg:hidden" />
           <nav className="hidden lg:flex items-center gap-7 text-[11px] uppercase tracking-[0.22em] text-[#D9CCBA]">
             <a href="#story" className="hover:text-[#C5A46D] transition">
               Our Story
@@ -376,7 +377,7 @@ export function LuxuryHome({
       </div>
 
       {/* SECTION 01: OUR STORY (Video 2 Editorial Numbered Reveal) */}
-      <section id="story" className="border-t border-[#C5A46D]/15 bg-[#211812] py-24 md:py-32">
+      <section id="story" className="border-t border-[#C5A46D]/15 bg-[#211812] py-16 md:py-28">
         <div className="mx-auto grid max-w-7xl gap-14 px-6 lg:grid-cols-12 lg:items-center">
           <motion.div
             initial={{ opacity: 0, y: 36 }}
@@ -450,7 +451,7 @@ export function LuxuryHome({
       </section>
 
       {/* SECTION 02: SIGNATURE MENU SHOWCASE */}
-      <section id="menu" className="border-t border-[#C5A46D]/15 bg-[#171615] py-24 md:py-32">
+      <section id="menu" className="border-t border-[#C5A46D]/15 bg-[#171615] py-16 md:py-28">
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>

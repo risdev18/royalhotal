@@ -35,8 +35,12 @@ export function DemoBar({
 
   return (
     <>
-      {/* Sleek Floating OMBRIX Demo Switcher (Bottom-Right, never clutters the luxury header) */}
-      <div className="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-2">
+      {/* Sleek Floating OMBRIX Demo Switcher (Bottom-Right, avoids mobile cart bar on menu route) */}
+      <div
+        className={`fixed right-3 z-50 flex flex-col items-end gap-2 ${
+          currentRoute === "menu" ? "bottom-20 sm:bottom-4" : "bottom-3 sm:bottom-4"
+        }`}
+      >
         {expanded && (
           <div className="w-72 border border-[#C5A46D]/40 bg-[#120E0B]/95 p-4 shadow-2xl backdrop-blur-md text-xs space-y-3">
             <div className="flex items-center justify-between border-b border-[#C5A46D]/20 pb-2">
